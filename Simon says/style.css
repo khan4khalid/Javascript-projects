@@ -25,3 +25,10 @@ h1,h2{
 .green{
     background-color: #63aac0;
 }
+.flash{
+    background-color: white;
+}
+
+.userFlash{
+    background-color:green;
+}
